@@ -1,0 +1,6 @@
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/powdertoy_vita.dir
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/powdertoy_vita-velf.dir
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/powdertoy_vita.self-self.dir
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/powdertoy_vita.vpk-vpk.dir
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/User/Desktop/arcax/powdertoy-vita/build/CMakeFiles/rebuild_cache.dir
