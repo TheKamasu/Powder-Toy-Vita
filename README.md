@@ -89,18 +89,6 @@ DISCORD: https://discord.gg/y4RzC9Pf38
 | X / L1+X | undo; на паузе X — один шаг |
 | CIRCLE | очистить всё (отменяемо) |
 
-## Сборка
-
-Нужен VitaSDK. Сборка ведётся из каталога с исходниками:
-
-```sh
-mkdir build && cd build
-cmake .. -DCMAKE_TOOLCHAIN_FILE=$VITASDK/share/vita.toolchain.cmake
-cmake --build .
-# результат: powdertoy_vita.vpk
-```
-
-Готовый `powdertoy_vita_v21.vpk` лежит в корне репозитория.
 
 ## Тесты (хост)
 
