@@ -1,4 +1,4 @@
-PLS JOIN TO DISCORD: https://discord.gg/y4RzC9Pf38 there is latest news about releases and saves!
+PLS JOIN TO DISCORD: https://discord.gg/y4RzC9Pf38 there is latest news about releases and saves! In discord releases publishes first
 EN|
 Hi! This is my first PS Vita homebrew — a clone of The Powder Toy (TPT).
 
